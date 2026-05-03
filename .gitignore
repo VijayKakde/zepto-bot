@@ -1,0 +1,13 @@
+# Sensitive files - never push these
+cookies/
+screenshots/
+config.py
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Env
+.env
